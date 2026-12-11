@@ -17,6 +17,9 @@
     <!-- 워크스페이스 루트에 docker 심볼릭 자동 생성 (repo sync 시).
          src=프로젝트 내 경로(layers/meta-torooc/docker), dest=루트 기준. -->
     <linkfile src="docker" dest="docker"/>
+    <!-- deploy.sh(빌드·업로드)와 거기서 쓰는 torooc_build.sh 도 루트에 심볼릭 생성 -->
+    <linkfile src="tools/deploy.sh" dest="deploy.sh"/>
+    <linkfile src="tools/torooc_build.sh" dest="torooc_build.sh"/>
   </project>
   <project name="meta-ros"    path="layers/meta-ros"    remote="ros"
            revision="aa528c3b312e2b6a4bcc9c78c9b6175030d29b7e" upstream="refs/heads/scarthgap"/>
